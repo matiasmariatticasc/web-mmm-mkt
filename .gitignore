@@ -1,0 +1,8 @@
+node_modules
+dist
+out
+.netlify
+.DS_Store
+*.local
+PAGINA_WEB_mmm.pdf
+comentarios de clientes/
